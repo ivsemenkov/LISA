@@ -131,7 +131,7 @@ using them:
 MEG-MASC is available from its
 [OSF repository](https://doi.org/10.17605/OSF.IO/AG3KJ). Our fitted ICA objects
 are hosted in a [separate OSF project](https://osf.io/3wrft/). These external
-files are not covered by this repository's MIT license. Check the current
+files are not covered by this repository's BSD-3-Clause license. Check the current
 license or reuse terms on the linked OSF project pages before using them.
 
 For OSF projects that require authentication:
@@ -393,4 +393,4 @@ reproducing the results of Défossez et al. (2023).
 
 ## License
 
-LISA is released under the [MIT License](LICENSE).
+LISA is released under the [BSD-3-Clause License](LICENSE).
