@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0000-0003-1515-7062"
 repository-code: "https://github.com/ivsemenkov/LISA"
 url: "https://ivsemenkov.github.io/LISA/"
-license: MIT
+license: BSD-3-Clause
 preferred-citation:
   type: article
   title: "Interpretable MEG decoding of perceived speech: Source-space patterns and the stimulus features that drive retrieval"
